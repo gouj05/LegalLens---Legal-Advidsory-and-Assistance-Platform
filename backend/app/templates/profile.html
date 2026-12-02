@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+
+{% block title %}
+Complete Your Profile | LegalLens
+{% endblock %}
+
+
+{% block content %}
+
+<div class="profile-page">
+
+    <div class="profile-container">
+
+        <div class="profile-header">
+
+            <a
+                href="/"
+                class="profile-logo"
+            >
+
+                <i class="bi bi-scale"></i>
+
+                LegalLens
+
+            </a>
+
+        </div>
+
+
+        <div class="profile-card">
+
+            <div class="profile-icon">
+
+                <i class="bi bi-person-check"></i>
+
+            </div>
+
+
+            <h2>
+                Complete Your Profile
+            </h2>
+
+
+            <p>
+                Help us provide a better experience
+                by completing a few basic details.
+            </p>
+
+
+            <form id="profileForm">
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Phone Number
+
+                    </label>
+
+                    <input
+                        type="tel"
+                        class="form-control"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        City
+
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="city"
+                        placeholder="Enter your city"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="mb-4">
+
+                    <label class="form-label">
+
+                        State
+
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="state"
+                        placeholder="Enter your state"
+                        required
+                    >
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn btn-primary w-100 profile-submit"
+                >
+
+                    Complete Profile
+
+                    <i class="bi bi-arrow-right"></i>
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script
+    src="{{ url_for('static', path='js/profile.js') }}"
+></script>
+
+{% endblock %}

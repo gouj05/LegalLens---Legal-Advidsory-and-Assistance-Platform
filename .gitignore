@@ -1,0 +1,129 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Virtual Environments
+# ==============================
+venv/
+env/
+.venv/
+myvenv/
+ENV/
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+client_secret*.json
+
+# ==============================
+# IDE / Editors
+# ==============================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ==============================
+# Logs and Temporary Files
+# ==============================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ==============================
+# Database Files / Backups
+# ==============================
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+*.dump
+*.backup
+
+# ==============================
+# ChromaDB / Vector Database
+# ==============================
+chroma_db/
+chroma_db_new/
+chroma/
+*.index
+
+# ==============================
+# Uploaded / User-Generated Files
+# ==============================
+uploads/
+media/
+user_uploads/
+*.pdf
+*.docx
+*.doc
+
+# ==============================
+# AI / ML Model Cache
+# ==============================
+.cache/
+huggingface/
+transformers/
+sentence_transformers/
+
+# ==============================
+# Frontend Dependencies
+# ==============================
+node_modules/
+.npm/
+.parcel-cache/
+.next/
+dist/
+
+# ==============================
+# Python Testing
+# ==============================
+.tox/
+.nox/
+.hypothesis/
+
+# ==============================
+# Local Configuration
+# ==============================
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local

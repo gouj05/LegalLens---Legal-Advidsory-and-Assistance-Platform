@@ -1,0 +1,272 @@
+{% extends "base.html" %}
+
+{% block title %}
+LegalLens | Smart Legal Assistance
+{% endblock %}
+
+
+{% block content %}
+
+<nav class="navbar navbar-expand-lg navbar-dark legal-navbar">
+
+    <div class="container">
+
+        <a class="navbar-brand logo" href="/">
+            <i class="bi bi-scale"></i>
+            LegalLens
+        </a>
+
+        <a
+            href="/auth/login"
+            class="btn btn-outline-light"
+        >
+            <i class="bi bi-google"></i>
+            Continue with Google
+        </a>
+
+    </div>
+
+</nav>
+
+
+<section class="hero-section">
+
+    <div class="container">
+
+        <div class="row align-items-center min-vh-100">
+
+            <div class="col-lg-7">
+
+                <span class="hero-badge">
+                    <i class="bi bi-shield-check"></i>
+                    Legal Assistance Made Simple
+                </span>
+
+
+                <h1 class="hero-title">
+
+                    Understand Your
+                    <span>Legal Concerns</span>
+                    With Confidence
+
+                </h1>
+
+
+                <p class="hero-description">
+
+                    LegalLens helps you understand your legal concerns,
+                    explore possible next steps, and connect with legal
+                    professionals when you need expert guidance.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="/auth/login"
+                        class="btn btn-primary btn-lg hero-btn"
+                    >
+
+                        <i class="bi bi-google"></i>
+
+                        Get Started with Google
+
+                    </a>
+
+
+                    <a
+                        href="#how-it-works"
+                        class="btn btn-outline-light btn-lg"
+                    >
+
+                        How It Works
+
+                    </a>
+
+                </div>
+
+
+                <p class="hero-note">
+
+                    <i class="bi bi-shield-lock"></i>
+
+                    Your information is handled securely.
+
+                </p>
+
+            </div>
+
+
+            <div class="col-lg-5">
+
+                <div class="legal-card">
+
+                    <div class="legal-icon">
+
+                        <i class="bi bi-chat-square-text"></i>
+
+                    </div>
+
+                    <h3>
+                        How can we help?
+                    </h3>
+
+                    <p>
+                        Describe your concern and receive
+                        general legal information.
+                    </p>
+
+                    <div class="example-question">
+
+                        <i class="bi bi-arrow-right-circle"></i>
+
+                        I have a property dispute...
+
+                    </div>
+
+                    <div class="example-question">
+
+                        <i class="bi bi-arrow-right-circle"></i>
+
+                        My employer has not paid my salary...
+
+                    </div>
+
+                    <div class="example-question">
+
+                        <i class="bi bi-arrow-right-circle"></i>
+
+                        I received a legal notice...
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section
+    id="how-it-works"
+    class="how-section"
+>
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2>
+                How LegalLens Works
+            </h2>
+
+            <p>
+                Simple guidance. Better understanding.
+                Professional help when needed.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-number">
+                        1
+                    </div>
+
+                    <h4>
+                        Describe Your Concern
+                    </h4>
+
+                    <p>
+                        Tell us about your legal issue
+                        in simple language.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-number">
+                        2
+                    </div>
+
+                    <h4>
+                        Get General Guidance
+                    </h4>
+
+                    <p>
+                        Understand the nature of your concern
+                        and possible next steps.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-number">
+                        3
+                    </div>
+
+                    <h4>
+                        Consult a Professional
+                    </h4>
+
+                    <p>
+                        Connect with a suitable legal
+                        professional when needed.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer class="legal-footer">
+
+    <div class="container text-center">
+
+        <h5>
+            <i class="bi bi-scale"></i>
+            LegalLens
+        </h5>
+
+        <p>
+            General legal information.
+            Professional consultation when required.
+        </p>
+
+        <small>
+            LegalLens does not replace professional legal advice.
+        </small>
+
+    </div>
+
+</footer>
+
+{% endblock %}

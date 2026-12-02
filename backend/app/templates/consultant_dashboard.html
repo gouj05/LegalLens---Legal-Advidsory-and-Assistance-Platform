@@ -1,0 +1,72 @@
+
+{% extends "base.html" %}
+
+{% block title %}Consultant Dashboard | LegalLens{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold">Consultant Dashboard</h2>
+            <p class="text-muted mb-0">
+                Welcome, {{ user.name }}. Manage your legal consulting workspace.
+            </p>
+        </div>
+
+        <a href="/auth/logout" class="btn btn-outline-danger">
+            <i class="bi bi-box-arrow-right me-1"></i> Logout
+        </a>
+    </div>
+
+    <div class="alert alert-info">
+        <strong>Prototype dashboard:</strong>
+        Consultant profile management and consultation requests
+        will be connected in the next development phase.
+    </div>
+
+    <div class="row g-4 mt-2">
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm p-4">
+                <i class="bi bi-person-badge fs-1 text-primary mb-3"></i>
+                <h5>My Profile</h5>
+                <p class="text-muted">
+                    View and manage your basic account details.
+                </p>
+                <a href="/profile" class="btn btn-outline-primary mt-auto">
+                    View Profile
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm p-4">
+                <i class="bi bi-calendar-check fs-1 text-primary mb-3"></i>
+                <h5>Availability</h5>
+                <p class="text-muted">
+                    Availability management will be added here.
+                </p>
+                <button class="btn btn-outline-secondary mt-auto" disabled>
+                    Coming Soon
+                </button>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm p-4">
+                <i class="bi bi-chat-left-text fs-1 text-primary mb-3"></i>
+                <h5>Consultation Requests</h5>
+                <p class="text-muted">
+                    View and manage client requests in a future update.
+                </p>
+                <button class="btn btn-outline-secondary mt-auto" disabled>
+                    Coming Soon
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+{% endblock %}

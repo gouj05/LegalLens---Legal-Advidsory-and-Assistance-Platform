@@ -1,0 +1,295 @@
+{% extends "base.html" %}
+
+{% block title %}
+Dashboard | LegalLens
+{% endblock %}
+
+
+{% block content %}
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <a
+            href="/dashboard"
+            class="dashboard-logo"
+        >
+
+            <i class="bi bi-scale"></i>
+
+            LegalLens
+
+        </a>
+
+
+        <div class="sidebar-menu">
+
+            <a
+                href="/dashboard"
+                class="sidebar-item active"
+            >
+
+                <i class="bi bi-house"></i>
+
+                Dashboard
+
+            </a>
+
+
+            <a
+               href="#"
+               class="sidebar-item"
+               id="newLegalChatLink"
+           >
+
+                <i class="bi bi-chat-square-text"></i>
+
+                New Legal Chat
+
+            </a>
+
+
+            <a
+                href="#"
+                class="sidebar-item"
+            >
+
+                <i class="bi bi-file-earmark-text"></i>
+
+                My Issues
+
+            </a>
+
+
+            <a
+                href="/consultants-page"
+                class="sidebar-item"
+            >
+
+                <i class="bi bi-person-badge"></i>
+
+                Consultants
+
+            </a>
+
+        </div>
+
+
+        <div class="sidebar-bottom">
+
+            <a
+                href="/auth/logout"
+                class="sidebar-item logout"
+            >
+
+                <i class="bi bi-box-arrow-right"></i>
+
+                Logout
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+
+    <main class="dashboard-main">
+
+
+        <div class="dashboard-topbar">
+
+            <div>
+
+                <p class="welcome-text">
+                    LEGAL ASSISTANCE PLATFORM
+                </p>
+
+                <h2>
+                    How can we help you today?
+                </h2>
+
+            </div>
+
+
+            <div class="user-avatar">
+
+                <i class="bi bi-person"></i>
+
+            </div>
+
+        </div>
+
+
+        <!-- WELCOME CARD -->
+
+        <div class="welcome-card">
+
+            <div>
+
+                <span class="welcome-badge">
+
+                    <i class="bi bi-shield-check"></i>
+
+                    General Legal Information
+
+                </span>
+
+
+                <h3>
+
+                    Get clarity on your
+                    legal concerns.
+
+                </h3>
+
+
+                <p>
+
+                    Describe your situation in simple words.
+                    LegalLens will help you understand the
+                    nature of your concern and possible next steps.
+
+                </p>
+
+            </div>
+
+
+            <div class="welcome-scale">
+
+                <i class="bi bi-scale"></i>
+
+            </div>
+
+        </div>
+
+
+        <!-- START CARD -->
+
+        <div class="action-section">
+
+            <h4>
+                What would you like to do?
+            </h4>
+
+
+            <div class="row g-4">
+
+
+                <div class="col-md-6">
+
+                    <div class="action-card">
+
+                        <div class="action-icon">
+
+                            <i class="bi bi-chat-dots"></i>
+
+                        </div>
+
+
+                        <h5>
+
+                            Discuss a Legal Concern
+
+                        </h5>
+
+
+                        <p>
+
+                            Describe your situation and receive
+                            general legal information.
+
+                        </p>
+
+
+                        <button
+                            class="btn btn-primary"
+                            id="startChatBtn"
+                        >
+
+                            Start Conversation
+
+                            <i class="bi bi-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6">
+
+                    <div class="action-card">
+
+                        <div class="action-icon gold">
+
+                            <i class="bi bi-person-check"></i>
+
+                        </div>
+
+
+                        <h5>
+
+                            Find a Consultant
+
+                        </h5>
+
+
+                        <p>
+
+                            Connect with a legal professional
+                            for personalized guidance.
+
+                        </p>
+
+
+                        <button
+                            href="/consultants-page"
+                            class="btn btn-outline-primary"
+                            id="findConsultantBtn"
+                        >
+
+                            Browse Consultants
+
+                            <i class="bi bi-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- DISCLAIMER -->
+
+        <div class="dashboard-disclaimer">
+
+            <i class="bi bi-info-circle"></i>
+
+            <span>
+
+                LegalLens provides general legal information
+                and does not replace professional legal advice.
+
+            </span>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="{{ url_for('static', path='js/dashboard.js') }}"></script>
+<script src="{{ url_for('static', path='js/chat.js') }}"></script>
+
+{% endblock %}
